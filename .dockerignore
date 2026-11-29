@@ -1,0 +1,7 @@
+.git
+.deepeval
+__pycache__
+*.pyc
+*.exe
+outputs/bin
+.vscode

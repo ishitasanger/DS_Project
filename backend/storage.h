@@ -61,10 +61,11 @@ struct LogEntry {
     string result;
     string reason;
 };
+
 class Storage {
 public:
-    int n;                               // M2
-    map<string, pair<int,int>> table;    // M2
+    int n;                               
+    map<string, pair<int,int>> table;    
 
     // M1
     vector<string> array;                // "" = free, otherwise pid
