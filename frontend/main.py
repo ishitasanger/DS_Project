@@ -47,7 +47,7 @@ class SimulatorApp:
         style.theme_use("clam")
         self._configure_styles(style)
 
-        self.backend = BackendAdapter(total_blocks=100)
+        self.backend = BackendAdapter(total_blocks=500)
         self.notebook = ttk.Notebook(root)
         self.notebook.pack(fill="both", expand=True)
         self._init_tabs()
