@@ -17,4 +17,4 @@ COPY render-start.sh /app/render-start.sh
 RUN chmod +x /app/render-start.sh
 ENV PORT=10000
 EXPOSE 10000
-CMD ["/app/render-start.sh"]
+CMD ["bash", "/app/render-start.sh"]
